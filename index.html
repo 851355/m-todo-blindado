@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MÉTODO BLINDADO - SIGMA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-red: #ff0000;
+            --whatsapp-green: #25d366;
+            --bg-dark: #0a0a0a;
+            --card-bg: #121212;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            background: radial-gradient(circle at top, #2b0505 0%, #0a0a0a 100%);
+        }
+
+        .container {
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+            background: var(--card-bg);
+            padding: 35px 20px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.9);
+        }
+
+        .alert-badge {
+            background: rgba(255, 0, 0, 0.15);
+            color: var(--primary-red);
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: 900;
+            display: inline-block;
+            margin-bottom: 25px;
+            border: 1px solid var(--primary-red);
+            letter-spacing: 2px;
+        }
+
+        h1 {
+            font-size: 24px;
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            color: white;
+        }
+
+        .main-text {
+            font-size: 14px;
+            color: #d1d1d1;
+            line-height: 1.6;
+            margin-bottom: 35px;
+            text-align: left;
+            border-left: 3px solid var(--primary-red);
+            padding-left: 15px;
+        }
+
+        .main-text b {
+            color: white;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 90%;
+            padding: 16px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 13px;
+            text-transform: uppercase;
+            transition: 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        /* 1º Passo - Destaque Total */
+        .btn-register {
+            background: var(--primary-red);
+            color: white;
+            box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+            animation: pulse-red 2s infinite;
+        }
+
+        /* 2º Passo - Secundário elegante */
+        .btn-lessons {
+            background: transparent;
+            color: var(--whatsapp-green);
+            border: 2px solid var(--whatsapp-green);
+        }
+
+        .btn:hover {
+            transform: scale(1.02);
+        }
+
+        @keyframes pulse-red {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.5); }
+            70% { transform: scale(1.03); box-shadow: 0 0 0 12px rgba(255, 0, 0, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 0, 0, 0); }
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 10px;
+            color: #444;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="alert-badge">MÉTODO BLINDADO ATIVADO</div>
+        
+        <h1>O SEGREDO PARA VENCER NO AVIATOR</h1>
+
+        <div class="main-text">
+            Jogar Aviator sem método, estratégia ou dicas é se <b>condenar à derrota</b>. É como entrar em um campo de batalha desarmado. <br><br>
+            Siga os passos abaixo e descubra o segredo que até <b>milionários — e pessoas como eu —</b> usam para vencer.
+        </div>
+
+        <div class="btn-group">
+            <a href="https://media1.placard.co.mz/redirect.aspx?pid=5453&bid=1690" class="btn btn-register">
+                1° Passo: Registrar-me agora
+            </a>
+
+            <a href="https://whatsapp.com/channel/0029Vb2Za3D9MF8zPesAnW1Q" class="btn btn-lessons">
+                2° Entrar no Grupo de aulas
+            </a>
+        </div>
+
+        <footer>
+            SISTEMA DE ALTA PERFORMANCE © 2025
+        </footer>
+    </div>
+
+</body>
+</html>
